@@ -1,0 +1,23 @@
+{
+  "name": "promptres",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dompurify": "^3.3.1",
+    "express": "^5.2.1",
+    "jsdom": "^27.3.0",
+    "markdown-it": "^14.1.0",
+    "marked": "^17.0.0",
+    "nodemon": "^3.1.10",
+    "undici": "^7.16.0"
+  }
+}
